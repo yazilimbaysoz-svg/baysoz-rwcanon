@@ -1,0 +1,21 @@
+# Baysöz Labs <baysozlabs@proton.me>
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.env
+.env.*
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.sarif
+*.tmp
+.DS_Store

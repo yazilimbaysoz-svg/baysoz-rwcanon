@@ -1,0 +1,71 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "baysoz-rwcanon"
+version = "0.1.0"
+description = "Offline Prometheus Remote-Write 1.0/2.0 wire-conformance oracle with SARIF CI gates — Baysöz Labs <baysozlabs@proton.me>"
+readme = "README.md"
+requires-python = ">=3.13"
+license = { text = "MIT" }
+authors = [
+  { name = "Baysöz Labs", email = "baysozlabs@proton.me" },
+]
+maintainers = [
+  { name = "Baysöz Labs", email = "baysozlabs@proton.me" },
+]
+keywords = [
+  "prometheus",
+  "remote-write",
+  "observability",
+  "conformance",
+  "sarif",
+  "protobuf",
+  "snappy",
+  "cli",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: System Administrators",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: System :: Monitoring",
+  "Topic :: Software Development :: Quality Assurance",
+  "Typing :: Typed",
+]
+dependencies = []
+
+[project.scripts]
+baysoz-rwcanon = "baysoz_rwcanon.cli:main"
+rwcanon = "baysoz_rwcanon.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/yazilimbaysoz-svg/baysoz-rwcanon"
+Repository = "https://github.com/yazilimbaysoz-svg/baysoz-rwcanon"
+Issues = "https://github.com/yazilimbaysoz-svg/baysoz-rwcanon/issues"
+Security = "https://github.com/yazilimbaysoz-svg/baysoz-rwcanon/blob/main/SECURITY.md"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/baysoz_rwcanon"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "S", "B"]
+ignore = []
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101", "S311"]
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+addopts = "-ra"
+testpaths = ["tests"]
