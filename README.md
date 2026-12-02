@@ -1,6 +1,7 @@
 # baysoz-rwcanon
 
 [![Vendor](https://img.shields.io/badge/vendor-Bays%C3%B6z%20Labs-0b7285)](https://github.com/yazilimbaysoz-svg)
+[![CI](https://github.com/yazilimbaysoz-svg/baysoz-rwcanon/actions/workflows/ci.yml/badge.svg)](https://github.com/yazilimbaysoz-svg/baysoz-rwcanon/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/python-3.13%2B-3776ab)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Dependencies](https://img.shields.io/badge/runtime%20dependencies-0-success)](pyproject.toml)
